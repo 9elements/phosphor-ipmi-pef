@@ -1,0 +1,16 @@
+[Unit]
+Description=Phosphor IPMI PEF service
+After=xyz.openbmc_project.Logging.service
+Wants=xyz.openbmc_project.Logging.service
+After=xyz.openbmc_project.Logging.IPMI.service
+Wants=xyz.openbmc_project.Logging.IPMI.service
+
+[Service]
+Type=dbus
+BusName=xyz.openbmc_project.PEF
+SyslogIdentifier=phosphor-ipmi-pef
+ExecStart=/usr/bin/phosphor-ipmi-pef
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

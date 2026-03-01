@@ -1,0 +1,6 @@
+option(
+    'pef-persist-dir-path',
+    type: 'string',
+    value: '/var/lib/phosphor-ipmi-pef',
+    description: 'Directory path for PEF configuration persistence'
+)

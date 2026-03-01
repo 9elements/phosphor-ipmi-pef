@@ -1,0 +1,34 @@
+[
+    {
+        "fields": {
+            "alertPolicyNumber": 0,
+            "enabled": false,
+            "event1": {
+                "andMask": 0,
+                "compare1": 0,
+                "compare2": 0,
+                "offsetMask": 65535
+            },
+            "event2": {
+                "andMask": 0,
+                "compare1": 0,
+                "compare2": 0,
+                "offsetMask": 0
+            },
+            "event3": {
+                "andMask": 0,
+                "compare1": 0,
+                "compare2": 0,
+                "offsetMask": 0
+            },
+            "eventFilterAction": 1,
+            "eventSeverity": 0,
+            "eventType": 111,
+            "generatorID": 65535,
+            "sensorNumber": 19,
+            "sensorType": 1,
+            "writeProtected": false
+        },
+        "id": 1
+    }
+]

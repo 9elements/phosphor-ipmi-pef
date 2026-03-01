@@ -1,0 +1,18 @@
+{
+    "actionsEventMessagesEnabled": false,
+    "globalActions": {
+        "alertActionEnabled": false,
+        "diagInterruptEnabled": false,
+        "oemActionEnabled": false,
+        "powerCycleActionEnabled": false,
+        "powerDownActionEnabled": false,
+        "resetActionEnabled": false
+    },
+    "lastProcessedEventIdByBMC": true,
+    "pefAlertStartupDelay": 0,
+    "pefEnabled": false,
+    "pefStartupDelay": 0,
+    "petSystemGuid": "\u0000",
+    "petSystemGuidOverride": false,
+    "postponeTimerSec": 0
+}
